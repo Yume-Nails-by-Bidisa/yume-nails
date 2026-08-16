@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yume Nails by Bidisa — handmade, custom-sized press-on nails. Dream it, Wear it.">
+  <title>Yume Nails by Bidisa — Dream it, Wear it.</title>
+  <style>
+    :root { --black:#111; --white:#fff; --line:#d8d8d4; --muted:#666; }
+    *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth}
+    body{font-family:Georgia,"Times New Roman",serif;background:#fff;color:var(--black);line-height:1.65}
+    img{display:block;max-width:100%} a{color:inherit}
+    header,section,footer{width:min(1100px,calc(100% - 32px));margin:0 auto}
+    .topbar{padding:22px 0 10px;text-align:center;border-bottom:1px solid #111}
+    .brand{font-size:clamp(2.2rem,7vw,4.4rem);letter-spacing:4px;line-height:1;text-transform:uppercase}
+    .byline{margin-top:7px;font-size:1rem;font-style:italic;letter-spacing:2px}
+    nav{display:flex;justify-content:center;flex-wrap:wrap;gap:22px;padding:15px 0 4px;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+    nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+    .hero{padding:38px 0 70px;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .hero-copy{text-align:left}.eyebrow{font-size:.78rem;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px}
+    h1{font-size:clamp(2.7rem,7vw,5rem);font-weight:normal;line-height:1.05;margin-bottom:18px}h1 em{font-style:italic}
+    .hero-copy p{color:var(--muted);max-width:520px;margin-bottom:24px}
+    .hero-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid #111;padding:8px;background:#fff}
+    .btn{display:inline-block;padding:11px 20px;margin:5px 5px 5px 0;border:1px solid #111;background:#111;color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:1.2px;text-transform:uppercase;transition:.2s}
+    .btn.light{background:#fff;color:#111}.btn:hover{transform:translateY(-1px);opacity:.82}
+    section{padding:65px 0;border-top:1px solid var(--line)}
+    .section-head{text-align:center;margin-bottom:30px}.section-head .eyebrow{margin-bottom:8px}
+    h2{font-size:clamp(2rem,5vw,3rem);font-weight:normal}.section-intro{color:var(--muted);max-width:650px;margin:12px auto 0}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .feature{border:1px solid #111;padding:22px;min-height:190px;background:#fff}.feature .number{font-size:.8rem;letter-spacing:2px}
+    .feature h3{font-size:1.15rem;margin:14px 0 8px;font-weight:normal}.feature p{color:var(--muted);font-size:.92rem}
+    .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:center}.about-photo{width:100%;max-height:620px;object-fit:cover;border:1px solid #111;padding:8px}
+    .about-copy h2{margin-bottom:18px}.about-copy p{color:var(--muted);margin-bottom:16px}.signature{font-style:italic;font-size:1.4rem;margin-top:20px}
+    .products{grid-template-columns:repeat(3,1fr)}.product{border:1px solid #111;background:#fff;overflow:hidden}
+    .product img{width:100%;aspect-ratio:1/1;object-fit:cover;border-bottom:1px solid #111;transition:transform .25s}.product:hover img{transform:scale(1.025)}
+    .product-info{padding:18px}.product h3{font-size:1.35rem;font-weight:normal;margin-bottom:7px}.product p{color:var(--muted);font-size:.9rem}
+    .steps{grid-template-columns:repeat(4,1fr)}.step{text-align:center;border-top:2px solid #111;padding:18px 8px}.step-number{font-size:1.5rem}.step h3{font-weight:normal;margin:8px 0}.step p{color:var(--muted);font-size:.9rem}
+    .included{grid-template-columns:repeat(3,1fr)}.included .feature{min-height:auto;text-align:center}
+    details{border-top:1px solid #111;padding:17px 0}details:last-child{border-bottom:1px solid #111}summary{cursor:pointer;font-size:1.05rem}details p{color:var(--muted);padding:10px 25px 0 0}
+    footer{padding:60px 0 35px;text-align:center;border-top:1px solid #111}footer h2{margin-bottom:10px}footer p{color:var(--muted)}.footer-small{margin-top:28px;font-size:.8rem}
+    @media(max-width:800px){.hero,.about{grid-template-columns:1fr;gap:28px}.hero-copy{text-align:center}.hero-copy p{margin-left:auto;margin-right:auto}.grid,.steps{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:520px){header,section,footer{width:min(100% - 22px,1100px)}nav{gap:12px;font-size:.7rem}.grid,.products,.included,.steps{grid-template-columns:1fr}.hero{padding-bottom:45px}section{padding:48px 0}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Yume Nails</div><div class="byline">by Bidisa · Dream it, Wear it.</div>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#collections">Collections</a><a href="#order">How to Order</a><a href="#faq">FAQ</a></nav>
+</header>
+<main id="home">
+  <div class="hero">
+    <div class="hero-copy"><div class="eyebrow">Handmade · Custom-Sized · Made in India</div><h1><em>Dream it,</em><br>Wear it.</h1><p>Premium handmade press-on nails made in India. Reusable, custom-sized, and crafted with love — one beautiful set at a time.</p><a href="#collections" class="btn">Shop Collections</a><a href="#order" class="btn light">How to Order</a></div>
+    <img class="hero-photo" src="images/yume-nails-hero.jpg" alt="Yume Nails by Bidisa handmade nail set">
+  </div>
+  <section><div class="section-head"><div class="eyebrow">Why Yume Nails</div><h2>Made by hand, made for you</h2></div><div class="grid">
+    <div class="feature"><div class="number">01</div><h3>Handmade with care</h3><p>Every nail is painted and finished by hand — no two sets are ever quite the same.</p></div>
+    <div class="feature"><div class="number">02</div><h3>Reusable for multiple wears</h3><p>Look after them well and your set can be worn again and again.</p></div>
+    <div class="feature"><div class="number">03</div><h3>Custom sizing available</h3><p>Every set can be made to fit your own nail measurements, not a generic size.</p></div>
+    <div class="feature"><div class="number">04</div><h3>Made in India</h3><p>Designed, painted, and packed with love, right here at home.</p></div>
+  </div></section>
+  <section id="about"><div class="about"><img class="about-photo" src="images/bidisa.jpg" alt="Bidisa, founder of Yume Nails"><div class="about-copy"><div class="eyebrow">The hands behind Yume Nails</div><h2>Hi, I'm Bidisa ♡</h2><p>Yume Nails is my little world of handmade press-on nails — created with creativity, care, and a love for details.</p><p>I believe your nails can be a small but beautiful way to express your mood, your style, and a little bit of your personality.</p><p>Every set is made to feel special, from the design to the final details.</p><div class="signature">Dream it, Wear it.</div></div></div></section>
+  <section id="collections"><div class="section-head"><div class="eyebrow">Best Sellers</div><h2>Our favorite collections</h2><p class="section-intro">Explore a few of our signature designs. Custom sets are also welcome.</p></div><div class="grid products">
+    <article class="product"><img src="images/pressed-petals.jpg" alt="Pressed Petals press-on nails"><div class="product-info"><h3>Pressed Petals</h3><p>Watercolor blue and lilac florals with gold leaf flecks, on a soft milky base.</p></div></article>
+    <article class="product"><img src="images/vintage-rose.jpg" alt="Vintage Rose press-on nails"><div class="product-info"><h3>Vintage Rose</h3><p>Deep wine reds and hand-painted gold florals, finished with a gilded edge.</p></div></article>
+    <article class="product"><img src="images/deep-blue.jpg" alt="Deep Blue press-on nails"><div class="product-info"><h3>Deep Blue</h3><p>Ocean blues with hand-drawn sharks and silver marbling for something different.</p></div></article>
+    <article class="product"><img src="images/cherry-darling.jpg" alt="Cherry Darling press-on nails"><div class="product-info"><h3>Cherry Darling</h3><p>Sheer shimmering pink with glossy cherry details — sweet and easy to wear.</p></div></article>
+    <article class="product"><img src="images/cherry-red-dot.jpg" alt="Cherry Red Dot press-on nails"><div class="product-info"><h3>Cherry Red Dot</h3><p>A playful polka-dot French tip in classic cherry red with a soft lace edge.</p></div></article>
+  </div><p style="text-align:center;color:#666;margin-top:22px;font-size:.9rem"><em>Prices can be added later — DM us for current pricing and custom orders.</em></p></section>
+  <section id="order"><div class="section-head"><div class="eyebrow">How Ordering Works</div><h2>From idea to your doorstep</h2></div><div class="grid steps">
+    <div class="step"><div class="step-number">01</div><h3>Choose your design</h3><p>Pick a collection or bring your own idea.</p></div><div class="step"><div class="step-number">02</div><h3>Measure your nails</h3><p>Use your nail measurements for a custom fit.</p></div><div class="step"><div class="step-number">03</div><h3>Send your details</h3><p>Share your sizes, design, and order details.</p></div><div class="step"><div class="step-number">04</div><h3>Receive your nails</h3><p>Handmade, packed, and shipped to you.</p></div>
+  </div><div style="text-align:center;margin-top:28px"><a class="btn" href="https://wa.me/916290912261" target="_blank" rel="noopener">Order on WhatsApp</a><a class="btn light" href="https://instagram.com/yumenails2026" target="_blank" rel="noopener">DM on Instagram</a></div></section>
+  <section><div class="section-head"><div class="eyebrow">What's Included</div><h2>Everything you need, in every box</h2></div><div class="grid included">
+    <div class="feature"><h3>Press-on nails</h3><p>Your handmade nail set.</p></div><div class="feature"><h3>Nail glue</h3><p>For secure application.</p></div><div class="feature"><h3>Adhesive tabs</h3><p>For an easy temporary wear.</p></div><div class="feature"><h3>Cuticle stick</h3><p>For neat preparation.</p></div><div class="feature"><h3>Nail file</h3><p>For gentle shaping.</p></div><div class="feature"><h3>Alcohol wipe</h3><p>For clean nail preparation.</p></div>
+  </div></section>
+  <section id="faq"><div class="section-head"><div class="eyebrow">FAQ</div><h2>Good to know</h2></div>
+    <details><summary>How long do they last?</summary><p>With proper application and care, most sets last 1–2 weeks per wear, and can be reapplied multiple times.</p></details>
+    <details><summary>Are they reusable?</summary><p>Yes — if removed gently and stored well, most sets can be worn several times.</p></details>
+    <details><summary>Do they damage natural nails?</summary><p>Not when applied and removed correctly. Follow the application and removal instructions included with your order.</p></details>
+  </section>
+</main>
+<footer><div class="eyebrow">Yume Nails by Bidisa</div><h2>Ready to wear your dream nails?</h2><p>Let's create something beautiful for you.</p><div style="margin-top:18px"><a href="https://instagram.com/yumenails2026" class="btn" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/916290912261" class="btn light" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:nailsyume6@gmail.com" class="btn light">Email</a></div><p class="footer-small">© 2026 Yume Nails by Bidisa. All rights reserved.</p></footer>
+</body>
+</html>
